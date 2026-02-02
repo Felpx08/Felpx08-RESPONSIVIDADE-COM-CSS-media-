@@ -1,0 +1,11 @@
+    .box{
+        width: 50%;
+        background: lightblue;
+        padding: 20px;
+    }
+
+    @media (max-width: 600px){
+        .box{
+            width: 100%;
+        }
+    }

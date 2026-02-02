@@ -1,0 +1,17 @@
+.container {
+display: flex;
+gap: 10px;
+}
+
+.box {
+background: rgb(134, 238, 16);
+padding: 20px;
+}
+
+@media (max-width: 600px) {
+.container {
+flex-direction: column;
+
+}
+}
+

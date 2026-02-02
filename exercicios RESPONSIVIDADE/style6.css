@@ -1,0 +1,15 @@
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.card{
+    background: lightblue;
+    padding: 20px;
+    text-align: center;
+}
+@media (max-width: 600px){
+    .grid{
+        grid-template-columns: 1fr;
+    }
+}

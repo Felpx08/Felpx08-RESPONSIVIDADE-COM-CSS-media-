@@ -1,0 +1,11 @@
+header{
+    background: blue;
+    color: rgb(255, 255, 255);
+    padding: 20px;
+}
+
+@media (max-width: 600px){
+    header{
+        background: green;
+    }
+}

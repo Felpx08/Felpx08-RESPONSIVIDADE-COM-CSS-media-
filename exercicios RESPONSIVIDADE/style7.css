@@ -1,0 +1,9 @@
+img {
+width: 200px;
+}
+
+@media (max-width: 600px) {
+img {
+display: none;
+}
+}
